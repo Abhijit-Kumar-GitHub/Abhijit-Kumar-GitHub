@@ -1,6 +1,6 @@
 # Hi, I'm Abhijit Kumar
 
-I'm an SDE intern on the AI team at MoveInSync and a final-year computer science student at Lovely Professional University. Before this I was a software engineer intern at Microsoft, working on AI agents for Dynamics 365 Sales and the evaluation harness that tested them.
+I'm an AI/ML intern at MoveInSync and a final-year computer science student at Lovely Professional University. Before this I was a software engineer intern at Microsoft, working on AI agents for Dynamics 365 Sales and the evaluation harness that tested them.
 
 I like backend systems, data pipelines, and measuring whether a thing really works.
 
